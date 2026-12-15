@@ -4,7 +4,7 @@ An arcade-style demo of **Bob**, an elevator-dispatch AI written for a
 university programming course's Elevators project. Watch Bob replay real
 games, race him against a simple baseline AI, or try to beat him yourself.
 
-**Play it:** https://leew1234.github.io/bob-ai-demo/
+**Play it:** https://leew0525.github.io/bob-ai-demo/
 
 It's one self-contained `index.html` (game engine, replays and fonts inlined).
 No server or internet is needed: download it and open it in a browser.
